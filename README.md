@@ -46,13 +46,6 @@ An HTML-based project exploring Earth trends.
 
 [View Project](https://github.com/htetwadyaung/EarthTrendExplorer)
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=htetwadyaung&show_icons=true&theme=tokyonight" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=htetwadyaung&layout=compact&theme=tokyonight" height="170">
-</p>
-
 ## 🤝 Connect With Me
 
 <p align="center">
