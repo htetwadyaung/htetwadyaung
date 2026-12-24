@@ -1,16 +1,11 @@
-&#x20;\<p align="center">
-&#x20; \<img src="./profile-banner.png" width="100%" alt="Htet Wady Aung Banner">
-\</p>
+# 👋 Hi, I'm Htet Wady Aung
 
-\<h1 align="center">Hi, I'm Htet Wady Aung 👋\</h1>
-\<h3 align="center">AI Data Specialist | Computer Vision Enthusiast\</h3>
+### AI Data Specialist | Computer Vision Enthusiast
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Artificial_Intelligence-1E3A8A?style=for-the-badge&logo=ai&logoColor=white](https://img.shields.io/badge/Artificial_Intelligence-1E3A8A?style=for-the-badge\&logo=ai\&logoColor=white)" alt="Artificial Intelligence">
-&#x20; \<img src="[https://img.shields.io/badge/Computer_Vision-6D28D9?style=for-the-badge](https://img.shields.io/badge/Computer_Vision-6D28D9?style=for-the-badge)" alt="Computer Vision">
-&#x20; \<img src="[https://img.shields.io/badge/Data_Annotation-4F46E5?style=for-the-badge](https://img.shields.io/badge/Data_Annotation-4F46E5?style=for-the-badge)" alt="Data Annotation">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-\</p>
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-1E3A8A?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-6D28D9?style=for-the-badge)
+![Data Annotation](https://img.shields.io/badge/Data_Annotation-4F46E5?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ---
 
@@ -27,18 +22,19 @@ Hello! I'm **Htet Wady Aung**, an aspiring AI Data Specialist passionate about A
 
 ## 🛠️ Skills & Technologies
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,html,css,js,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,html,css,js,github,vscode\&theme=dark)" alt="Skills">
-\</p>
+![Python](https://skillicons.dev/icons?i=python)
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![GitHub](https://skillicons.dev/icons?i=github)
+![VS Code](https://skillicons.dev/icons?i=vscode)
 
-### Areas of Interest
+**Areas of Interest**
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Object_Detection-1E3A8A?style=flat-square](https://img.shields.io/badge/Object_Detection-1E3A8A?style=flat-square)" alt="Object Detection">
-&#x20; \<img src="[https://img.shields.io/badge/Image_Annotation-6D28D9?style=flat-square](https://img.shields.io/badge/Image_Annotation-6D28D9?style=flat-square)" alt="Image Annotation">
-&#x20; \<img src="[https://img.shields.io/badge/YOLO-4F46E5?style=flat-square](https://img.shields.io/badge/YOLO-4F46E5?style=flat-square)" alt="YOLO">
-&#x20; \<img src="[https://img.shields.io/badge/Dataset_Preparation-7C3AED?style=flat-square](https://img.shields.io/badge/Dataset_Preparation-7C3AED?style=flat-square)" alt="Dataset Preparation">
-\</p>
+![Object Detection](https://img.shields.io/badge/Object_Detection-1E3A8A?style=flat-square)
+![Image Annotation](https://img.shields.io/badge/Image_Annotation-6D28D9?style=flat-square)
+![YOLO](https://img.shields.io/badge/YOLO-4F46E5?style=flat-square)
+![Dataset Preparation](https://img.shields.io/badge/Dataset_Preparation-7C3AED?style=flat-square)
 
 ## 🚀 Featured Projects
 
@@ -62,22 +58,20 @@ An HTML-based project exploring Earth-related trends through a web interface.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=htetwadyaung&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=htetwadyaung\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats">   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=htetwadyaung&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=htetwadyaung\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=htetwadyaung&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=htetwadyaung&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=htetwadyaung\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=htetwadyaung&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=htetwadyaung&theme=tokyonight&hide_border=true)
 
 ## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://linkedin.com/in/htet-wadyaung](https://linkedin.com/in/htet-wadyaung)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/htetwadyaung](https://github.com/htetwadyaung)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-1E3A8A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-1E3A8A?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-&#x20; \</a>
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/htet-wadyaung)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-1E3A8A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/htetwadyaung)
 
 ---
 
-\<p align="center">💜 Thanks for visiting my GitHub Profile!\</p>
-\<p align="center">\<i>Build • Learn • Innovate\</i>\</p>
+💜 **Thanks for visiting my GitHub Profile!**
+
+*Build • Learn • Innovate*
